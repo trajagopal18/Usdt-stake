@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020"><title>BNBStake Demo</title><link rel="stylesheet" href="styles.css">
+</head><body><div class="shell">
+<header><a class="brand" href="#"><span class="logo">B</span><span>BNB<span class="gold">STAKE</span><small>SIMULATION ONLY</small></span></a><span class="network"><i></i> BSC Testnet Demo</span></header>
+<section class="hero"><div><span class="eyebrow">WEB3 REWARDS MODEL • SIMULATION</span><h1>Explore your<br><em>reward model.</em></h1><p>Calculator-only demonstration. No deposits, token approvals, payouts, or investment claims are enabled.</p><a class="button" href="#calc">Open calculator ↓</a></div>
+<div class="plan"><span>SIMULATED PLAN</span><strong>0.8<span>%</span></strong><small>Illustrative daily rate</small><hr><p><span>Duration</span><b>250 days</b></p><p><span>Simple total rewards</span><b>200% (math only)</b></p><p><span>Minimum example</span><b>$10</b></p></div></section>
+<section class="stats"><div><small>Contract</small><b>Calculator only</b></div><div><small>Token</small><b>No token deposits</b></div><div><small>Wallet</small><b id="wallet">Not connected</b></div><div><small>Funding</small><b>Not supported</b></div></section>
+<section id="calc" class="section"><div class="heading"><div><small>01 / SIMULATION</small><h2>Reward calculator</h2></div><span>Local arithmetic</span></div><div class="columns"><div class="box"><label>Example amount (USDT equivalent)</label><div class="amount"><span>$</span><input id="amount" type="number" min="10" step="1" value="100"></div><input id="slider" type="range" min="10" max="10000" step="10" value="100"><div class="range"><span>$10</span><span>$10,000</span></div><div class="mini"><div><small>Daily rate</small><b>0.8%</b></div><div><small>Term</small><b>250 days</b></div></div><p class="warning">Illustrative calculations only. No actual staking or investment returns exist in this demo.</p></div>
+<div class="box result"><small>Illustrative rewards</small><h3 id="rewards">$200.00</h3><p><span>Example principal</span><b id="principal">$100.00</b></p><p><span>Rewards (simple)</span><b id="reward">$200.00</b></p><p class="total"><span>Principal + rewards*</span><b id="sum">$300.00</b></p><small class="disclaimer">*Math only. The model described elsewhere does not allow principal withdrawals. This prototype does not represent available payouts.</small></div></div></section>
+<section class="section"><div class="heading"><div><small>02 / COMMISSION MODEL</small><h2>Referral allocation preview</h2></div><span>Illustrative only</span></div><div class="box"><div class="alloc-top"><div><small>Example amount</small><b id="base">$100.00</b></div><div><small>Developer + referral allocation</small><b class="gold">16%</b></div></div><div class="levels">
+<p><span>Developer wallet <small>4%</small></span><b id="dev">$4.00</b></p>
+<p><span>Level 1 <small>5%</small></span><b id="l1">$5.00</b></p>
+<p><span>Level 2 <small>3%</small></span><b id="l2">$3.00</b></p>
+<p><span>Level 3 <small>2%</small></span><b id="l3">$2.00</b></p>
+<p><span>Level 4 <small>1%</small></span><b id="l4">$1.00</b></p>
+<p><span>Level 5 <small>1%</small></span><b id="l5">$1.00</b></p></div>
+<p class="warning">Developer allocation is now 4%. If referral levels are missing, the proposed model assigns their amounts to the developer; this demo does not make transfers. Total possible allocation is 16%.</div></section>
+<section class="section"><div class="heading"><div><small>03 / WALLET PREVIEW</small><h2>Wallet connection</h2></div></div><div class="box wallet"><div><h3>Connect a browser wallet</h3><p>Optional: show your public address and chain ID. This prototype does not request token approvals or send transactions.</p></div><button class="button" id="connect">Connect wallet</button></div><p class="message" id="msg">No wallet connected.</p></section>
+<section class="section"><div class="heading"><div><small>04 / SOURCE FILES</small><h2>Included components</h2></div></div><div class="modules"><article><b>Responsive UI</b><small>HTML + CSS, mobile-friendly</small></article><article><b>Calculator</b><small>0.8% × 250 days (simple math)</small></article><article><b>Commission preview</b><small>4% developer, 5 referral levels</small></article><article><b>Solidity demo</b><small>Read-only calculator contract</small></article></div></section>
+<footer><span class="brand"><span class="logo">B</span> BNBStake Demo</span><small>Educational prototype · no financial functionality</small></footer>
+</div><script src="app.js"></script></body></html>
